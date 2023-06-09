@@ -1,7 +1,7 @@
 # Commit
 
-Commit타입: :이모지: 내용 #이슈번호
-`ex) feat: :sparkles: 로그인 API 추가 #1`
+Commit타입: :이모지: 내용 #이슈번호.  👉 ex) `feat: :sparkles: 로그인 API 추가 #1` 
+
 커밋 내용은 한글로 작성!
 
 commit 종류 | 이모지 | commit type
@@ -13,5 +13,6 @@ commit 종류 | 이모지 | commit type
 문서를 수정 | :books: ⇒ 📚 | docs:
 코드를 정렬 | :memo: ⇒ 🗒️ | test:
 잡일 | :wrench: ⇒ 🛠️ | chore:
+
 
 출처 : 찬욱멘토님
